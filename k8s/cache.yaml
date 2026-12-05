@@ -13,4 +13,4 @@ spec:
     spec:
       containers:
         - name: valkey
-          image: docker.io/valkey/valkey:9.2-alpine@sha256:cdcb7b1c7b6f1c9cb9442c71ac6275e78184657448407b2c1fdde7ee8024f4fb
+          image: docker.io/valkey/valkey:9.2-alpine@sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66

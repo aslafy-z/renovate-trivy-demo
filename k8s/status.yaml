@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: kener
-          image: rajnandan1/kener:4.2.1
+          image: rajnandan1/kener:v4.2.3
         - name: proxy
           image: nginx:1-alpine
